@@ -49,3 +49,31 @@ Change the frequency the index performs a rebalance
 Parameters
 * tickcount - number (in minutes) between each rebalance
 
+### index start now
+
+Start the index process and buy all the required amounts of coins to match the desired percentages
+
+## Debug Commands
+The below functions are run automatically within the Celery task processes and are not required during normal usage of the index.
+
+### debug coin_update
+
+Run an API call to request the current values of coins from the exchange
+
+### debug wallet_update
+
+Run an API call to request the current amounts of owned coins from the exchange and update the index with those values
+
+### debug perform_algo
+
+Run the function to calculate and create the list of coins which have exceeded the threshold are are due for re-balancing and pass them into the re-balance function to be purchased and sold.
+
+### debug perform_rebalance (coin1) (amount1) (coin2) (amount2)
+
+Run the function to sell a coin above the threshold percentage and buy one below it
+
+Parameters
+* coin1 - the coin to sell
+* amount1 - the amount of coin1 to sell
+* coin2 - the coin to buy
+* amount2 - the amount of coin2 to buy
