@@ -2,9 +2,9 @@
 
 Requirements:
 * Linux Operating System (Ubuntu 16.04 Prefered)
-* RabbitMQ Installed
+* [RabbitMQ](https://www.rabbitmq.com/) Installed
 * Python installed - this app should work with both Python 2.7 and Python 3
-* Pip installed
+* pip installed
 
 ##### Configure your Bittrex API key
 1. Create a copy of the configuration template
