@@ -42,4 +42,4 @@ $ celery -A Tasks worker -B --loglevel=DEBUG --concurrency=4
 ```
 
 ##### Notes
-Only the celery task is required for your index to continue to be managed. The condex main frontend main.py is only require for modifying and maintaining the index fund.
+Only the celery task is required for your index to continue to be managed. The condex main frontend main.py is only required for modifying and maintaining the index fund.
