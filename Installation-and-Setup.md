@@ -14,7 +14,7 @@ $ cp config/CondexConfig.py.template config/CondexConfig.py
 2. edit the configuration file and paste your Bittrex public API key in BITTREX_PUB and your secret key in BITTREX_SEC
 
 ##### Setup Commands
-Open a terminal and type the following
+Open a terminal and type the following:
 ```text
 $ git clone git@github.com:R4stl1n/condex.git
 
