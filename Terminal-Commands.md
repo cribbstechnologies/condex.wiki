@@ -49,9 +49,17 @@ Change the frequency the index performs a rebalance
 Parameters
 * tickcount - number (in minutes) between each rebalance
 
-### index start now
+### index start
 
-Start the index process and buy all the required amounts of coins to match the desired percentages
+Start the index process with no initial buys
+
+### index stop
+
+Stop the index process
+
+### index gen
+
+Starts the index including initial buys of coins.
 
 ## Debug Commands
 The below functions are run automatically within the Celery task processes and are not required during normal usage of the index.
