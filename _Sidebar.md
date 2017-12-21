@@ -7,4 +7,4 @@
 
 [Terminal Commands](https://github.com/cribbstechnologies/condex/wiki/Terminal-Commands)
 
-[Create Your Index] (https://github.com/cribbstechnologies/condex/wiki/Create-Your-Index)
+[Create Your Index](https://github.com/cribbstechnologies/condex/wiki/Create-Your-Index)
