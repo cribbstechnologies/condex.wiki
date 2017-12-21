@@ -1,5 +1,5 @@
 ### Table of Contents
-[About](https://github.com/cribbstechnologies/condex/wiki/About)
+[About](https://github.com/cribbstechnologies/condex/wiki/)
 
 [How it Works](https://github.com/cribbstechnologies/condex/wiki/How-it-Works)
 
